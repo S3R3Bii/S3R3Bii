@@ -34,13 +34,22 @@ A rule flagged 16 of 23 synthetic tickets that needed review and sent 21 others 
 
 ## [Homebase](https://github.com/S3R3Bii/homebase-portfolio)
 
-Which home fits a buyer’s budget and commute? Homebase applies the firm limits first, then shows how the remaining homes score. Try switching the first priority from commute to living space.
+A shorter commute puts Alder Cottage first. Give living space more weight and Birch House moves ahead. Lower the budget and only Spruce Bungalow still qualifies. [Try the same choices in the ranking demo](https://s3r3bii.github.io/homebase-portfolio/).
 
-[![The original Homebase map showing three fictional homes and a sample workplace on an OpenStreetMap basemap.](https://james-jean-data-science.s3r3bii.chatgpt.site/assets/homebase/search-map.png)](https://james-jean-data-science.s3r3bii.chatgpt.site/assets/homebase/map/)
+[![Homebase map animation. Changing the priority reorders the shortlist. Reducing the budget removes two price pins.](assets/homebase/homebase-map.gif)](https://s3r3bii.github.io/homebase-portfolio/)
 
-*The map uses fictional homes and illustrative commute times. Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The original search combined 455 records into 451 distinct homes across Minnesota and Wisconsin. [See the case study](https://james-jean-data-science.s3r3bii.chatgpt.site/#homebase).*
+*The animation uses fictional homes and illustrative drive times. The public demo lets you change the rankings. Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
 
-[Explore the map](https://james-jean-data-science.s3r3bii.chatgpt.site/assets/homebase/map/) · [Try the ranking demo](https://s3r3bii.github.io/homebase-portfolio/) · [Homebase repository](https://github.com/S3R3Bii/homebase-portfolio)
+<details>
+<summary>See the original house-search interface</summary>
+
+[![The original Homebase interface showing three fictional homes around a sample workplace on an OpenStreetMap basemap.](assets/homebase/search-map.png)](https://james-jean-data-science.s3r3bii.chatgpt.site/#homebase)
+
+The original search combined 455 records into 451 distinct homes across Minnesota and Wisconsin. This screenshot uses the example properties to show how the commute filter works. [Read the case study](https://james-jean-data-science.s3r3bii.chatgpt.site/#homebase).
+
+</details>
+
+[Homebase repository](https://github.com/S3R3Bii/homebase-portfolio) · [Try the ranking demo](https://s3r3bii.github.io/homebase-portfolio/)
 
 ## Research experience and publications
 
